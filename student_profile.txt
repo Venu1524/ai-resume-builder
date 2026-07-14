@@ -1,0 +1,22 @@
+Job Title: Machine Learning Engineer / AI Engineer
+Company: TechNova Solutions
+Location: Remote
+
+About the Role:
+We are looking for a highly skilled AI/ML Engineer to build scalable machine learning systems and intelligent data products. The ideal candidate will have strong experience in end-to-end ML engineering, NLP, large language models (LLMs), and cloud data pipelines.
+
+Key Responsibilities:
+- Design, develop, and deploy machine learning models and AI applications.
+- Build and optimize data pipelines using tools like Apache Airflow and Kafka.
+- Implement Retrieval-Augmented Generation (RAG) pipelines and fine-tune Large Language Models (LLMs) for specific business use cases.
+- Work closely with backend engineers to integrate ML models into production via robust APIs (FastAPI, Flask, etc.).
+- Develop anomaly detection systems, time-series forecasting, and optimization models.
+
+Required Skills & Qualifications:
+- Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+- Proficiency in Python and experience with machine learning frameworks like PyTorch or Scikit-Learn.
+- Experience with building APIs using FastAPI or Node.js.
+- Familiarity with Vector Databases and semantic search/embeddings.
+- Knowledge of Data Engineering concepts, Airflow, Docker, and Kubernetes.
+- Experience with LangChain, LlamaIndex, or similar LLM orchestration frameworks.
+- Strong problem-solving skills and a passion for building AI-first platforms.

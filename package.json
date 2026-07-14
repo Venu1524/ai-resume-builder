@@ -1,0 +1,45 @@
+# Katari Venu
+**Machine Learning Engineer / AI Engineer**
+📍 Remote | 📞 +91-7995174613 | ✉️ katarivenu2005@gmail.com | 🔗 [LinkedIn](linkedin.com/in/venu-katari-466a692b0/)
+
+## Summary
+Highly skilled AI/ML Engineer with a strong background in developing scalable machine learning systems, large language models (LLMs), and cloud data pipelines. Proven experience in implementing end-to-end ML engineering, NLP, RAG pipelines, and deploying robust models via FastAPI. Passionate about building AI-first platforms and optimizing data pipelines using Apache Airflow and Kafka.
+
+## Education
+**Indian Institute of Technology Bhilai**
+*B.Tech in Computer Science Engineering* (2023 - 2027)
+- **Achievements:** Secured an All India Rank (AIR) 7,219 in JEE Advanced 2023.
+
+## Technical Skills
+- **Machine Learning & AI:** PyTorch, Scikit-learn, LangChain, LlamaIndex, RAG Pipelines, LLMs, OpenAI API, Semantic Embeddings, Time-Series Forecasting, Anomaly Detection
+- **Programming Languages:** Python, C++, SQL, JavaScript
+- **Data Engineering:** Apache Kafka, Apache Airflow, Docker, Kubernetes, Hadoop, ETL Pipelines
+- **Web Development & APIs:** FastAPI, REST APIs, React.js, Node.js
+- **Databases:** PostgreSQL, MongoDB, Vector Databases (Semantic Search), Redis, DuckDB
+
+## Projects & Experience
+
+**Retail Sales Analytics Intelligence System**
+*Python, PyTorch, FastAPI, Kafka, Airflow, PostgreSQL, Docker*
+- Built an end-to-end ML and data engineering platform integrating batch pipelines (Airflow) with real-time streaming (Kafka), processing 50K+ records/day.
+- Developed time-series forecasting models (LSTM, Prophet) achieving 15–20% improvement in demand prediction accuracy.
+- Implemented anomaly detection using Isolation Forest and Z-score methods, reducing missed anomalies by 25%.
+- Created a FastAPI inference service to integrate ML models into production, reducing response time to under 200ms.
+
+**Climate Intelligence System**
+*Python, PyTorch, XGBoost, DuckDB, FastAPI, Airflow*
+- Designed a data platform handling 100K+ climate records with ETL pipelines using Airflow.
+- Built ensemble forecasting models (Prophet + LSTM) and an XGBoost risk scoring system, improving long-term CO2 prediction accuracy by 18% and consistency by 20%.
+- Exposed 15+ FastAPI endpoints and integrated with a real-time analytics dashboard serving sub-second responses.
+
+**AI Resume Analyzer – Full Stack AI SaaS Platform**
+*React.js, Node.js, MongoDB, OpenAI, Redis*
+- Built a production-grade AI platform to analyze resumes against job descriptions using LLMs and OpenAI semantic embeddings.
+- Designed an ATS scoring system (0–100) combining LLM evaluation and cosine similarity.
+- Implemented secure backend architecture and integrated Redis caching to reduce repeated computation.
+
+**Data Analyst Agent**
+*LangChain, Gemini API, Python, Streamlit, Pandas*
+- Built an LLM-powered data analysis agent that converts natural language queries into executable Python code.
+- Engineered fault-tolerant execution with multi-key LLM fallback and retry logic, ensuring consistent performance.
+- Implemented sandboxed code execution environment to safely isolate LLM-generated code.

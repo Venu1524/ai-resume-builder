@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+crewai
+crewai-tools
+langchain-openai
+pydantic
+python-dotenv
+python-multipart
+markdown
+fpdf2
